@@ -5,6 +5,7 @@
 기획부터 배포까지 끝까지 만들어 냅니다.</br>
 I start from real user problems, think about where a product should go,
 and build it all the way from idea to deployment.
+
 ## Tech Stack
 
 **Frontend**<br/>
@@ -13,4 +14,4 @@ and build it all the way from idea to deployment.
 
 ## Links
 
-<a href="https://velog.io/@j15u_k7"><img src="https://img.shields.io/badge/Velog%20·%20j15u__k7-20C997?style=flat-square&logo=velog&logoColor=white"/></a>&nbsp;<a href="https://j15uk7.tistory.com"><img src="https://img.shields.io/badge/Tistory%20·%20j15uk7-FF5A4A?style=flat-square&logo=tistory&logoColor=white"/></a>&nbsp;<a href="https://www.linkedin.com/in/jyuuuuu0"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>&nbsp;<a href="mailto:jyuuuuuiu@gmail.com"><img src="https://img.shields.io/badge/Email%20·%20jyuuuuuiu@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white"/></a>
+<a href="https://velog.io/@j15u_k7"><img src="https://img.shields.io/badge/Velog%20·%20j15u__k7-20C997?style=flat-square&logo=velog&logoColor=white"/></a>&nbsp;<a href="https://j15uk7.tistory.com"><img src="https://img.shields.io/badge/Tistory%20·%20j15uk7-FF5A4A?style=flat-square&logo=tistory&logoColor=white"/></a>&nbsp;<a href="https://www.linkedin.com/in/jyuuuuu0"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>&nbsp;<a href="mailto:"><img src="https://img.shields.io/badge/Email%20·%20jyuuuuuiu@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white"/></a>
